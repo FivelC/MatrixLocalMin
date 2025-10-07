@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+x64/
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
